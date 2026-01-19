@@ -1,0 +1,64 @@
+JOHN DOE
+Software Engineer
+Email: john.doe@email.com | Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+PROFESSIONAL SUMMARY
+Results-driven software engineer with 5+ years of experience in full-stack development, cloud infrastructure, and agile methodologies. Proven track record of delivering scalable applications and improving system performance. Strong background in Python, JavaScript, and modern web frameworks.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, TypeScript, Java, SQL
+Frontend: React, Vue.js, HTML5, CSS3, Redux, Next.js
+Backend: Node.js, Django, Flask, Express.js, FastAPI
+Databases: PostgreSQL, MongoDB, Redis, MySQL
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes, CI/CD, GitHub Actions
+Tools & Methods: Git, Agile/Scrum, REST APIs, GraphQL, Microservices, TDD
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | TechCorp Inc. | San Francisco, CA | Jan 2022 - Present
+• Led development of microservices architecture serving 100K+ daily active users, improving system reliability by 40%
+• Implemented CI/CD pipelines using GitHub Actions and Docker, reducing deployment time from 2 hours to 15 minutes
+• Mentored team of 4 junior developers, conducting code reviews and establishing best practices
+• Designed and built RESTful APIs using Python FastAPI, handling 10M+ requests per day
+• Optimized database queries and implemented caching strategies, reducing API response times by 60%
+• Collaborated with product managers and designers in agile sprints to deliver features on schedule
+
+Software Engineer | StartupXYZ | Austin, TX | Jun 2019 - Dec 2021
+• Developed full-stack web applications using React, Node.js, and PostgreSQL for B2B SaaS platform
+• Built real-time data processing pipeline using Python and Redis, processing 50K events per hour
+• Implemented authentication and authorization system using JWT and OAuth2
+• Wrote comprehensive unit and integration tests achieving 85% code coverage
+• Participated in on-call rotation and resolved production incidents within SLA requirements
+• Contributed to technical documentation and internal knowledge base
+
+Junior Developer | Digital Solutions LLC | Remote | Aug 2018 - May 2019
+• Developed responsive web interfaces using React and modern JavaScript (ES6+)
+• Integrated third-party APIs including Stripe, SendGrid, and Google Maps
+• Fixed bugs and implemented feature requests based on customer feedback
+• Assisted in database schema design and migrations using Django ORM
+• Participated in daily standups and sprint planning meetings
+
+EDUCATION
+
+Bachelor of Science in Computer Science | University of California, Berkeley | 2018
+GPA: 3.7/4.0
+Relevant Coursework: Data Structures, Algorithms, Database Systems, Software Engineering, Web Development
+
+PROJECTS
+
+Open Source Contributions
+• Active contributor to popular Python libraries including FastAPI and Django REST Framework
+• Maintained personal open-source project with 500+ GitHub stars for API development tools
+
+Personal Portfolio Website
+• Built personal portfolio using Next.js, TypeScript, and Tailwind CSS
+• Implemented blog with MDX support and deployed on Vercel with automatic CI/CD
+
+CERTIFICATIONS
+• AWS Certified Solutions Architect - Associate (2023)
+• Certified Kubernetes Administrator (CKA) (2022)
+
+ADDITIONAL INFORMATION
+Languages: English (Native), Spanish (Conversational)
+Interests: Contributing to open source, technical blogging, hackathons, mentoring bootcamp students
