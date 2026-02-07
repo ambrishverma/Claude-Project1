@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario Fighter - Street Brawler Platformer</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Courier New', monospace;
+            overflow: hidden;
+        }
+        #gameContainer {
+            position: relative;
+            border: 3px solid #444;
+            border-radius: 8px;
+            box-shadow: 0 0 30px rgba(255, 100, 0, 0.3), 0 0 60px rgba(0, 100, 255, 0.15);
+        }
+        canvas {
+            display: block;
+            border-radius: 5px;
+            image-rendering: pixelated;
+        }
+        #controls {
+            position: absolute;
+            bottom: -55px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            color: #888;
+            font-size: 11px;
+            line-height: 1.6;
+        }
+        #controls span { color: #ff6644; }
+    </style>
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas" width="960" height="540"></canvas>
+        <div id="controls">
+            <span>MOVE:</span> Arrow Keys / WASD | <span>JUMP:</span> Space/W/Up |
+            <span>PUNCH:</span> J | <span>KICK:</span> K |
+            <span>UPPERCUT:</span> Up+J | <span>HADOUKEN:</span> L |
+            <span>SPIN KICK:</span> Down+K | <span>SUPER COMBO:</span> X (when energy full)
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
