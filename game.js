@@ -4,6 +4,9 @@
 // ============================================================
 
 const canvas = document.getElementById('gameCanvas');
+canvas.tabIndex = 1;
+canvas.focus();
+canvas.addEventListener('click', () => canvas.focus());
 const ctx = canvas.getContext('2d');
 const W = canvas.width;
 const H = canvas.height;
@@ -53,15 +56,19 @@ const SFX = {
 // ============================================================
 const keys = {};
 const justPressed = {};
+const justPressedBuffer = {};
 window.addEventListener('keydown', e => {
-    if (!keys[e.code]) justPressed[e.code] = true;
+    if (!keys[e.code]) justPressedBuffer[e.code] = true;
     keys[e.code] = true;
     e.preventDefault();
 });
 window.addEventListener('keyup', e => { keys[e.code] = false; e.preventDefault(); });
 function isDown(code) { return !!keys[code]; }
 function wasPressed(code) { return !!justPressed[code]; }
-function clearJustPressed() { for (const k in justPressed) delete justPressed[k]; }
+function clearJustPressed() {
+    for (const k in justPressed) delete justPressed[k];
+    for (const k in justPressedBuffer) { justPressed[k] = true; delete justPressedBuffer[k]; }
+}
 
 // ============================================================
 // PARTICLE SYSTEM
@@ -1569,7 +1576,6 @@ function update() {
             if (wasPressed('Enter')) { menuSelection = 0; gameState = 'menu'; }
             break;
     }
-    clearJustPressed();
 }
 
 function render() {
@@ -1624,6 +1630,7 @@ function render() {
 }
 
 function gameLoop() {
+    clearJustPressed();
     update();
     render();
     requestAnimationFrame(gameLoop);
